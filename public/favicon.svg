@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="DeviceStage">
-  <rect width="48" height="48" rx="12" fill="#111820"/>
-  <rect x="10" y="10" width="12" height="12" rx="3" fill="#246bde"/>
-  <rect x="26" y="10" width="12" height="12" rx="3" fill="#edf2f7"/>
-  <rect x="10" y="26" width="12" height="12" rx="3" fill="#edf2f7"/>
-  <rect x="26" y="26" width="12" height="12" rx="3" fill="#2e95ae"/>
-</svg>
