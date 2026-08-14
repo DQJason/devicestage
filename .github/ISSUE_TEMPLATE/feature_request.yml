@@ -1,0 +1,55 @@
+name: Feature request
+description: Propose a focused capability, QA rule, or workflow improvement.
+title: "[Feature]: "
+labels: ["type:feature", "needs:triage"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: Describe the concrete user or maintainer problem before proposing a solution.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: State the observable result and how it could be validated.
+    validations:
+      required: true
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - Prototype presentation
+        - Device/runtime behavior
+        - Flow modeling and playback
+        - QA rule or evidence
+        - Import/export schema
+        - Persistence/offline
+        - Accessibility
+        - Maintainer tooling
+        - Documentation
+    validations:
+      required: true
+  - type: textarea
+    id: contract
+    attributes:
+      label: Contract and risks
+      description: Explain effects on local-first privacy, shared runtime, deterministic QA, accessibility, schemas, compatibility, and licensing.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Submission checks
+      options:
+        - label: I reviewed the roadmap, non-goals, and existing issues.
+          required: true
+        - label: The proposal does not require unauthorized testing or proprietary assets.
+          required: true

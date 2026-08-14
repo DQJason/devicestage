@@ -1,0 +1,343 @@
+{
+  "testedAt": "2026-08-10T02:03:23.440Z",
+  "baseURL": "http://127.0.0.1:4173/",
+  "results": [
+    {
+      "name": "Application shell visible immediately",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "A local prototype workspace can be created",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "A JSON screen manifest imports through FileReader",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Created workspace and imported ScreenDefinition survive refresh",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Demo baseline resets to deterministic fictional seed data",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Large 430×932 device profile updates the shared shell",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "390×844 review profile restores without mutating screen bounds",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "All six workspace routes reachable",
+      "passed": true,
+      "detail": "projects, screens, flows, stage, qa, exports"
+    },
+    {
+      "name": "Portable review manifest exports as a local Blob download",
+      "passed": true,
+      "detail": "travel-editor-prototype-showcase-portable-review.json"
+    },
+    {
+      "name": "One active DeviceShell on presentation board",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "One shared SystemChrome before route traversal",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Four flat side sheets and one active runtime",
+      "passed": true,
+      "detail": "sheets=4"
+    },
+    {
+      "name": "SystemChrome remains single at screen-guest-import",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "DeviceShell instance preserved at screen-guest-import",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "SystemChrome remains single at screen-media-picker",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "DeviceShell instance preserved at screen-media-picker",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "SystemChrome remains single at screen-journey-classification",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "DeviceShell instance preserved at screen-journey-classification",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "SystemChrome remains single at screen-ai-analysis",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "DeviceShell instance preserved at screen-ai-analysis",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "SystemChrome remains single at screen-highlight-folder",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "DeviceShell instance preserved at screen-highlight-folder",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "SystemChrome remains single at screen-storyline-builder",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "DeviceShell instance preserved at screen-storyline-builder",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "SystemChrome remains single at screen-music-and-beat",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "DeviceShell instance preserved at screen-music-and-beat",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "SystemChrome remains single at screen-timeline-editor",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "DeviceShell instance preserved at screen-timeline-editor",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "SystemChrome remains single at screen-ai-assistant",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "DeviceShell instance preserved at screen-ai-assistant",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "SystemChrome remains single at screen-export-settings",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "DeviceShell instance preserved at screen-export-settings",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Ten application transitions traversed in shared runtime",
+      "passed": true,
+      "detail": "screen-launch → screen-guest-import → screen-media-picker → screen-journey-classification → screen-ai-analysis → screen-highlight-folder → screen-storyline-builder → screen-music-and-beat → screen-timeline-editor → screen-ai-assistant → screen-export-settings"
+    },
+    {
+      "name": "Broken Export destination blocks runtime navigation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Broken Export transition exposed in Flow builder",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Flow repair removes broken transition state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Repaired Export reaches Export Receipt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "All twelve seeded screens reached",
+      "passed": true,
+      "detail": "unique=12"
+    },
+    {
+      "name": "Timeline supplied status chrome masked",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Shared status bar still present after mask",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Flat side sheet loads definition into center runtime",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Immersive mode uses same DeviceShell instance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Immersive entry preserves current screen",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Immersive exit restores presentation board",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "QA blocks approval before passing retest",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Repair note does not pass finding",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Safe-area finding passes only after current retest",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Repaired Export transition passes deterministic retest",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "44×44 touch-target repair passes retest",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Presentation/runtime parity repair passes retest",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Reduced Motion finding passes with tasks preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Complete deterministic travel-editor flow passes after route repair",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Primary twelve-screen workflow completes with keyboard activation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Refresh restores workspace route and current screen",
+      "passed": true,
+      "detail": "screen=screen-export-receipt"
+    },
+    {
+      "name": "Offline banner appears",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Routes remain usable offline",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "QA evidence remains usable offline",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "tablet has no page-level horizontal overflow",
+      "passed": true,
+      "detail": "768/768"
+    },
+    {
+      "name": "tablet preserves internal device coordinates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile has no page-level horizontal overflow",
+      "passed": true,
+      "detail": "390/390"
+    },
+    {
+      "name": "mobile preserves internal device coordinates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop has no page-level horizontal overflow",
+      "passed": true,
+      "detail": "1440/1440"
+    },
+    {
+      "name": "desktop preserves internal device coordinates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile bottom navigation visible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "prefers-reduced-motion removes spatial transition duration",
+      "passed": true,
+      "detail": "1e-05s"
+    },
+    {
+      "name": "Screen selection remains operable with Reduced Motion",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "No blocking console errors",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "consoleErrors": [],
+  "failures": []
+}

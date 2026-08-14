@@ -1,0 +1,69 @@
+name: Bug report
+description: Report a reproducible DeviceStage defect.
+title: "[Bug]: "
+labels: ["type:bug", "needs:triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include private prototypes, customer files, credentials, or vulnerability details. Security reports belong in the private reporting flow.
+  - type: input
+    id: version
+    attributes:
+      label: DeviceStage version or commit
+      placeholder: v1.0.1 or commit SHA
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: Browser version, operating system, viewport, and affected route
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Use fictional or redacted data only.
+      placeholder: Numbered steps from a reset seed state when possible.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed behavior and evidence
+      description: Attach screenshots, exported manifests, or console output only after removing private data.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Projects
+        - Screens
+        - Flows
+        - Stage / DeviceShell
+        - QA Lab
+        - Exports
+        - Persistence / Offline
+        - Accessibility / Reduced Motion
+        - Build / Tooling
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Submission checks
+      options:
+        - label: I searched existing issues and reproduced this on the latest supported version.
+          required: true
+        - label: This report contains no private data, credentials, proprietary assets, or vulnerability details.
+          required: true

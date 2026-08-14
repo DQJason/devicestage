@@ -1,0 +1,49 @@
+{
+  "name": "devicestage",
+  "private": true,
+  "version": "1.0.1",
+  "description": "A local-first presentation runtime and deterministic QA workspace for mobile interactive prototypes.",
+  "license": "Apache-2.0",
+  "author": "DeviceStage contributors",
+  "homepage": "https://github.com/DQJason/devicestage#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DQJason/devicestage.git"
+  },
+  "bugs": {
+    "url": "https://github.com/DQJason/devicestage/issues"
+  },
+  "keywords": [
+    "prototype",
+    "mobile",
+    "qa",
+    "design-engineering",
+    "accessibility",
+    "local-first"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "typecheck": "tsc -b --pretty false",
+    "test:acceptance": "node scripts/browser-acceptance.mjs",
+    "test:offline": "node scripts/offline-smoke.mjs"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.2.6",
+    "@fontsource/inter": "^5.2.6",
+    "@fontsource/manrope": "^5.2.6",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "playwright-core": "^1.55.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  }
+}
